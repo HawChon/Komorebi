@@ -1,6 +1,6 @@
 # Komorebi
 
-*Komorebi* (木漏れ日) is the light that filters through the leaves of trees. This project is an animated web page that looks up into a tree canopy. Against the light, a canopy tiled with equilateral-triangle tiles is pushed open by the wind, and light leaks through the gaps between the tiles.
+*Komorebi* (树隙光/木漏れ日) is the light that filters through the leaves of trees. This project is an animated web page that looks up into a tree canopy. Against the light, a canopy tiled with equilateral-triangle tiles is pushed open by the wind, and light leaks through the gaps between the tiles.
 
 The idea fits in one sentence: **a plane tiling covers the plane exactly, and the moment it leaves the plane, light has to leak through.** Equilateral triangles tile a plane with no gaps. As soon as a tile rotates, or the whole surface bulges, it can no longer cover its original cell. The light that leaks through is not a hole cut out. It is the same tile, facing a different way.
 
